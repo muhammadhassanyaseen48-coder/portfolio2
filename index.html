@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hassan Yaseen | Web Developer & YouTube Expert</title>
+<meta name="description" content="Welcome to the official portfolio of Hassan Yaseen – a skilled Web Developer and YouTube Expert. Discover my projects, skills, and connect with me for collaborations.">
+
+</head>
+  <link rel="icon" href="photo/logo.png" type="image/jpg" > 
+  <link rel="apple-touch-icon" href="photo/logo.png">
+  <link rel="shortcut icon" href="photo/logo.png" type="image/x-icon" >
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+  <!-- ===== HEADER / NAVBAR ===== -->
+  <header class="header">
+    <a href="#" class="logo">Portfolio</a>
+     <input type="checkbox" id="menu-toggle" />
+  <label for="menu-toggle" class="menu-icon">&#9776;</label>
+    <nav class="navbar">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Skills</a>
+      <a href="#portfolio">Projects</a>
+      <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="home" id="home">
+    <div class="home-content">
+      <h3 class="hero-subset" >Hello, It's Me</h3>
+      <h1>Hassan Yaseen</h1>
+      <h3>And I'm a <span class="multiple-text"></span></h3>
+      <p>I build modern websites and Youtube automation workflows — with passion and precision.</p>
+      <div class="button">
+        <a href="#portfolio" class="btn-glass">View Projects</a>
+        <a href="#contact" class="btn-outline">Contact Me</a>
+      </div>
+   <br>
+      <div class="social-media" class="social-icons" >
+        <a href="https://www.facebook.com/profile.php?id=61563772667694" class="icon-3d" ><i class='bx bxl-facebook'></i></a>
+        <a href="https://www.linkedin.com/in/muhammad-hassan-701301363?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"  class="icon-3d"><i class='bx bxl-linkedin'></i></a>
+        <a href="https://www.instagram.com/mehar_hassan_2.0?igsh=MXA4Z3BmN3Jvdnh0Yg==" class="icon-3d" ><i class='bx bxl-instagram'></i></a>
+        <a href="https://youtube.com/@blackunmuted?si=IOS4Bg5-hQcAjftR" class="icon-3d" ><i class='bx bxl-youtube'></i></a>
+      </div>
+
+    </div>
+    <div class="home-img">
+      <img src="photo/hassan.jpg" alt="Muhammad Hassan" class="floating-img" >
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about" id="about">
+<h2 class="section-title">
+    <span class="white-text">About</span> <span class="highlight-text">Me</span>
+     </h2>
+    <p>
+      I'm Hassan Yaseen, a passionate web developer and YouTube automation expert. 
+      I create innovative, user-friendly websites and help content creators grow their YouTube channels with effective strategies.
+    </p>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+   <div class="hover-element" >
+  <section class="skills" id="services">
+    <h2 class="section-title">
+    <span class="highlight-text">My</span> <span class="white-text">Skills</span>
+     </h2>
+    <div class="skills-list">
+      <div class="skill">
+        <i class="bx bxl-html5"></i>
+        <h3>HTML 5</h3>
+      </div>
+      <div class="skill">
+        <i class="bx bxl-css3"></i>
+        <h3>CSS & Styling</h3>
+      </div>
+      <div class="skill">
+        <i class="bx bxl-javascript"></i>
+        <h3>JavaScript</h3>
+      </div>
+      <div class="skill">
+        <i class="bx bxl-youtube"></i>
+        <h3>YouTube Automation</h3>
+      </div>
+    </div>
+  </section>
+</div>
+  <!-- ===== PORTFOLIO SECTION ===== -->
+  <section class="portfolio" id="portfolio">
+   <h2 class="section-title">
+    <span class="highlight-text">My</span> <span class="white-text">Projects</span>
+     </h2>
+     <a href="https://abdullahkatafarm.com/index.html/">
+    <div class="portfolio-items">
+      <div class="portfolio-item">
+        <img src="photo/projectno1.jpg" alt="projectno1"> </a>
+        <h3>Web Development</h3>
+        <p>I craft responsive and moddern websites that bring ideas to life on every screen.From landing pages to full websites.I code it all clean and classy </p>
+      </div>
+      <a href="https://nextgenacademypk.com/index.html/">
+      <div class="portfolio-item"> 
+        <img src="photo/projectno3.jpg " alt="projectno2"> </a>
+        <h3>Web Development</h3>
+        <p>Whether it's a simple landing page or a full-scale web application, I bring ideas to life through structured code and creative design.</p>
+      </div>
+      <a href="https://youtube.com/@blackunmuted?si=IOS4Bg5-hQcAjftR">
+      <div class="portfolio-item"> 
+        <img src="photo/projectno2.jpg " alt="projectno3"> </a>
+        <h3>Youtube Automation</h3>
+        <p>I grow youtube automation channels to grow views and results without showing your face</p>
+      </div>
+      
+    </div>
+  </section>
+<!--contact form-->
+<section class="contact" id="contact">
+ <h2 class="section-title">
+    <span class="white-text">Contact</span> <span class="highlight-text">Me!</span>
+     </h2>
+
+     <div id="form-status"></div>
+     <div class="contact-form">
+        
+    <form action="contact.php" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+  <p class="quote">"Push your limits, because success starts where comfort ends."</p>
+</section> 
+
+   <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <!-- Link to JavaScript -->
+  <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
